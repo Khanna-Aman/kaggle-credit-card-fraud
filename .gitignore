@@ -1,0 +1,40 @@
+# Competition data and the original dataset: not redistributed (competition rules)
+/playground-series-s6e11/
+*.zip
+
+# Downloaded public prediction packs, caches, model outputs and submissions (large, or other people's work)
+/data/
+/oof/
+/submissions/
+/logs/
+catboost_info/
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.csv
+!/docs/*.csv
+
+# Credentials: never commit
+kaggle.json
+.kaggle/
+.env
+.env.*
+*.pem
+*.key
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+.claude/
