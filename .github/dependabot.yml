@@ -1,0 +1,8 @@
+# Keeps the pinned GitHub Actions current. Python pins stay fixed for reproducibility;
+# Dependabot security alerts still cover them.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
